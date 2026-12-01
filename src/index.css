@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: "Pretendard Variable", "Pretendard", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+  }
+
+  .font-display {
+    font-family: "Fraunces", "Gowun Batang", Georgia, serif;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+  }
+
+  .font-mono-num {
+    font-family: "JetBrains Mono", monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}

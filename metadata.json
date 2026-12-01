@@ -1,0 +1,6 @@
+{
+  "name": "somi (소미) — 초경량 보온·보냉 데일리 텀블러 & 머그",
+  "description": "깃털처럼 가벼운 165g 초경량 진공 단열과 360도 완전 밀폐 구조, 은은한 마이크로 플라워·도트 패턴을 담은 데일리 텀블러 & 머그컵 커스텀 쇼케이스",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
